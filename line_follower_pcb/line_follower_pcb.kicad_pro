@@ -489,7 +489,10 @@
   },
   "libraries": {
     "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_symbol_libs": [
+      "mp1584",
+      "oled_096"
+    ]
   },
   "meta": {
     "filename": "line_follower_pcb.kicad_pro",
@@ -665,7 +668,7 @@
         "uuid": "58940b36-4507-4076-9091-d38b36190d36"
       }
     ],
-    "used_designators": "U1-2",
+    "used_designators": "#PWR1-32,U1-4",
     "variants": []
   },
   "sheets": [
