@@ -656,6 +656,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -668,7 +676,7 @@
         "uuid": "58940b36-4507-4076-9091-d38b36190d36"
       }
     ],
-    "used_designators": "#PWR1-32,U1-4",
+    "used_designators": "#FLG1-7,#PWR1-32,A1,BATTERY1,C1-3,D1-5,J1,R1-38,SW1-5,U1-21",
     "variants": []
   },
   "sheets": [
