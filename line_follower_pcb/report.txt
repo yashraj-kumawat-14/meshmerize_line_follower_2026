@@ -1,0 +1,85 @@
+Info: Processing symbol 'R34:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'U1:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'SW5:Button_Switch_THT:SW_PUSH_6mm_H8mm'.
+Info: Processing symbol 'SW3:Button_Switch_THT:SW_PUSH_6mm_H8mm'.
+Info: Processing symbol 'SW2:Button_Switch_THT:SW_PUSH_6mm_H8mm'.
+Info: Processing symbol 'SW1:footprints:MTS-102'.
+Info: Processing symbol 'R38:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R37:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R36:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R35:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'U4:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'R33:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R32:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R31:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R30:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R29:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R28:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R27:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R26:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'U13:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'U21:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'U20:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'U19:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'U18:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'U17:footprints:tb6612fng'.
+Info: Processing symbol 'U16:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'U15:footprints:MODULE_DM-OLED096-636'.
+Info: Processing symbol 'U14:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'BATTERY1:Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical'.
+Info: Processing symbol 'U12:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'U11:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'U10:footprints:MODULE_BOB-09056'.
+Info: Processing symbol 'U9:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'U8:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'U7:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'U6:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'U5:footprints:OPTO_TCRT5000'.
+Info: Processing symbol 'D5:LED_THT:LED_D5.0mm_FlatTop'.
+Info: Processing symbol 'R6:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R5:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R4:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R2:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R1:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'MOTOR_2:Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical'.
+Info: Processing symbol 'MOTOR_1:Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical'.
+Info: Processing symbol 'J1:Connector_BarrelJack:BarrelJack_Horizontal'.
+Info: Processing symbol 'R24:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'D4:LED_THT:LED_D5.0mm_FlatTop'.
+Info: Processing symbol 'D3:LED_THT:LED_D5.0mm_FlatTop'.
+Info: Processing symbol 'D2:LED_THT:LED_D5.0mm_FlatTop'.
+Info: Processing symbol 'D1:Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal'.
+Info: Processing symbol 'C3:Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical'.
+Info: Processing symbol 'C2:Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical'.
+Info: Processing symbol 'C1:Capacitor_THT:C_Radial_D10.0mm_H12.5mm_P5.00mm'.
+Info: Processing symbol 'A1:Module:RaspberryPi_Pico_SMD_HandSolder'.
+Info: Processing symbol 'R13:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R19:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R20:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R21:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R22:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R18:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R17:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R16:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R15:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R14:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R12:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R11:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R23:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R10:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R9:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R8:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R25:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R7:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Removed unused net Net-(U1-PadCATH).
+Reconnected U1 pin E from Net-(U1-PadCATH) to GND.
+Reconnected U1 pin CATH from Net-(U1-PadCATH) to GND.
+Warning: No net found for component U15 pad S4 (no pin S4 in symbol).
+Warning: No net found for component U15 pad S1 (no pin S1 in symbol).
+Warning: No net found for component U15 pad S3 (no pin S3 in symbol).
+Warning: No net found for component U15 pad S2 (no pin S2 in symbol).
+Warning: No net found for component SW1 pad 3 (no pin 3 in symbol).
+
+
+Info: Total warnings: 5, errors: 0.

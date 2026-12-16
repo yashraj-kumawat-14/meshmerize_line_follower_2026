@@ -5209,6 +5209,12 @@
 		(uuid "9bebb66d-c9dd-45e5-be6e-a1d246a5a96f")
 	)
 	(junction
+		(at 66.04 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c2aa818-3946-41ff-b693-585e90d941f2")
+	)
+	(junction
 		(at 763.27 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7392,6 +7398,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 77.47) (xy 66.04 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79f11329-0206-4458-bcc5-165750c13f00")
+	)
+	(wire
+		(pts
 			(xy 109.22 212.09) (xy 113.03 212.09)
 		)
 		(stroke
@@ -7439,16 +7455,6 @@
 			(type default)
 		)
 		(uuid "7e07aae9-3840-4ab5-96c2-50d9630853ae")
-	)
-	(wire
-		(pts
-			(xy 67.31 77.47) (xy 68.58 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e4a5fbf-707d-4d93-b2fc-87a5335772c3")
 	)
 	(wire
 		(pts
@@ -8052,7 +8058,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 66.04) (xy 66.04 88.9)
+			(xy 66.04 66.04) (xy 66.04 77.47)
 		)
 		(stroke
 			(width 0)
@@ -10741,7 +10747,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 68.58 77.47 90)
+		(at 66.04 77.47 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10752,7 +10758,7 @@
 		(fields_autoplaced yes)
 		(uuid "0b54c7c2-ee45-429d-b9ac-33ea8e1b10be")
 		(property "Reference" "#PWR01"
-			(at 74.93 77.47 0)
+			(at 72.39 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10763,7 +10769,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 72.39 77.4699 90)
+			(at 69.85 77.4699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10774,7 +10780,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 68.58 77.47 0)
+			(at 66.04 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10785,7 +10791,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 77.47 0)
+			(at 66.04 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10796,7 +10802,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 68.58 77.47 0)
+			(at 66.04 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
