@@ -199,6 +199,12 @@
 		(path "/2ebdf9a6-2406-493c-92af-bfb262d8ad6e")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -351,6 +357,12 @@
 		(path "/bb6eeed0-6886-410a-8e7d-16014b25c1e7")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -632,6 +644,12 @@
 		(path "/2237928c-5e26-44b2-bc86-498975055c0c")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -775,6 +793,12 @@
 		(path "/a1cfa6c8-06ee-4fa7-9138-9ad04e8e60af")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1132,6 +1156,12 @@
 		(path "/7a717fb3-32fe-4351-8b99-de78d218b286")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1284,6 +1314,12 @@
 		(path "/a35da634-a6e3-4a48-9ebc-38933d5d05f2")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1436,6 +1472,12 @@
 		(path "/49718883-67c6-41c7-898f-1bce73ea1119")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1752,6 +1794,12 @@
 		(path "/cb50317b-3ce0-49d3-a3d0-34d374e3baec")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2127,22 +2175,22 @@
 			(uuid "2c36a692-930f-445f-ac02-9d2a97dc8c46")
 		)
 		(pad "1" thru_hole roundrect
-			(at -10.34 -4.6)
+			(at -10.34 -3.69)
 			(size 1.27 1.27)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.15)
-			(uuid "da635e08-f405-44c7-a924-fad127bf47ce")
+			(uuid "b7f2df5a-a746-413b-9737-c8364f57060b")
 		)
 		(pad "2" thru_hole roundrect
-			(at -10.33 6.21)
+			(at -10.33 5.31)
 			(size 1.27 1.27)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.15)
-			(uuid "2914227c-13e9-491d-b18b-3bccc311f1b4")
+			(uuid "be2097d7-6799-47e9-96e3-d3d639f9ee41")
 		)
 		(pad "2" thru_hole roundrect
 			(at -10.33 7.81)
@@ -2157,13 +2205,13 @@
 			(uuid "0cafd827-ea9c-49c4-b93b-20998c65ad29")
 		)
 		(pad "3" thru_hole roundrect
-			(at 8.66 6.32)
+			(at 8.66 5.31)
 			(size 1.27 1.27)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.15)
-			(uuid "34168e76-d1eb-47dc-9852-69b2dc38f2dc")
+			(uuid "de1a9a8c-efce-497f-8f18-cd8457024bfd")
 		)
 		(pad "3" thru_hole roundrect
 			(at 8.66 7.81)
@@ -2190,13 +2238,13 @@
 			(uuid "b5231caa-950c-4af6-887a-105e5625a22b")
 		)
 		(pad "4" thru_hole roundrect
-			(at 8.67 -4.62)
+			(at 8.67 -3.7)
 			(size 1.27 1.27)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.15)
-			(uuid "d4a6f153-3f65-4ec5-85eb-986d1def8960")
+			(uuid "4ceca6dd-b090-45c1-a37e-8268cfe0b628")
 		)
 		(zone
 			(layer "F.SilkS")
@@ -2229,16 +2277,27 @@
 			)
 		)
 		(group ""
-			(uuid "4cf6be33-a187-4761-9f38-73e8da34f590")
+			(uuid "e5474821-a9af-4d16-9338-7bd2f4f4f02e")
 			(members "0cafd827-ea9c-49c4-b93b-20998c65ad29" "2808fc15-fcda-4ec5-ad9e-2d55e8f23185"
-				"2914227c-13e9-491d-b18b-3bccc311f1b4" "2c36a692-930f-445f-ac02-9d2a97dc8c46"
-				"34168e76-d1eb-47dc-9852-69b2dc38f2dc" "519791bc-9f81-49fe-b154-9881ea4f18f5"
-				"73d8b2ce-bd68-4fca-8655-e00bbe8fa3d5" "81e91d61-108b-453b-9c23-a2c27a9c9093"
-				"b5231caa-950c-4af6-887a-105e5625a22b" "d4a6f153-3f65-4ec5-85eb-986d1def8960"
-				"da635e08-f405-44c7-a924-fad127bf47ce" "dba76605-83c6-472d-8c94-40878cc64467"
+				"2c36a692-930f-445f-ac02-9d2a97dc8c46" "4ceca6dd-b090-45c1-a37e-8268cfe0b628"
+				"519791bc-9f81-49fe-b154-9881ea4f18f5" "73d8b2ce-bd68-4fca-8655-e00bbe8fa3d5"
+				"81e91d61-108b-453b-9c23-a2c27a9c9093" "b5231caa-950c-4af6-887a-105e5625a22b"
+				"b7f2df5a-a746-413b-9737-c8364f57060b" "be2097d7-6799-47e9-96e3-d3d639f9ee41"
+				"dba76605-83c6-472d-8c94-40878cc64467" "de1a9a8c-efce-497f-8f18-cd8457024bfd"
 			)
 		)
 		(embedded_fonts no)
+		(model "/home/yantrigo/Desktop/projects/meshmerize_line_follower_2026/ver_2.0/3d_files/MP1584 Regulador.step"
+			(offset
+				(xyz -0.3 -1.3 -20.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -90)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -2306,6 +2365,12 @@
 		(path "/cac3a3a9-ab52-4605-8d21-5d2544a70f86")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2458,6 +2523,12 @@
 		(path "/871095cd-274b-464f-86b4-314d1ac8ea9a")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2610,6 +2681,12 @@
 		(path "/a424bc1f-8336-4b99-96e9-7876f4b15f6e")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2705,7 +2782,7 @@
 		(property "Reference" "U2"
 			(at 2.54 -20.41 0)
 			(layer "F.SilkS")
-			(uuid "bf54f48e-5a0e-4e17-b6de-5131e6688ff1")
+			(uuid "1558d889-492c-4205-96e9-7ac452c0e49f")
 			(effects
 				(font
 					(size 1 1)
@@ -2716,7 +2793,7 @@
 		(property "Value" "L7805"
 			(at 2.54 1.95 0)
 			(layer "F.Fab")
-			(uuid "e723ed4a-a9fb-4e76-8dbc-7847dcfa078c")
+			(uuid "48ba1913-c7a2-4ecf-afad-820fe06a7907")
 			(effects
 				(font
 					(size 1 1)
@@ -2728,7 +2805,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "87f56777-9ded-4aa4-9783-3694eb01395a")
+			(uuid "b2484441-3810-4ed7-ba4a-63079c9643a0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2739,7 +2816,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f0bf70cc-a2b8-419b-840b-90a52205baac")
+			(uuid "33ee6bcb-10a9-4334-af7a-677e0eedadee")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2762,6 +2839,12 @@
 		(path "/35e91171-def2-4ff6-bdad-ec272a785d2b")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3281,7 +3364,7 @@
 		(property "Reference" "SW1"
 			(at 1.905 -8.509 0)
 			(layer "F.SilkS")
-			(uuid "12cde28d-2cb7-4f03-af2f-8401ca46fee7")
+			(uuid "e30a73fd-80a8-462f-932a-9f596a437b40")
 			(effects
 				(font
 					(size 1.4 1.4)
@@ -3292,7 +3375,7 @@
 		(property "Value" "SW_SPST"
 			(at 3.683 8.636 0)
 			(layer "F.Fab")
-			(uuid "e9f29dc0-c20d-4594-b172-98f9355e2ccc")
+			(uuid "377ec477-566d-44a4-a0e5-0c52e93638b9")
 			(effects
 				(font
 					(size 1.4 1.4)
@@ -3304,7 +3387,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "327b5192-c42e-47df-8521-d29a6651d2b2")
+			(uuid "79720d40-bc96-4c8b-8180-ab5d325b475e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3315,7 +3398,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b0257692-be01-46fa-a134-3a80e8d6966c")
+			(uuid "e2124a3f-c1f9-4148-b926-88ddb0c0206d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3325,6 +3408,12 @@
 		(path "/a2c70f67-8fcf-499c-801c-03d114c518bb")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3711,6 +3800,12 @@
 		(path "/fd7f8f6a-6ae5-453b-8929-b27b384eb34c")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4081,6 +4176,12 @@
 		(path "/e74311ae-9531-4213-a8e0-814da8b8a8f4")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4287,6 +4388,12 @@
 		(path "/384ddf75-7376-4ffa-9f23-e9b124030d06")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4380,7 +4487,7 @@
 		(property "Reference" "U5"
 			(at -9.525 -13.97 0)
 			(layer "F.SilkS")
-			(uuid "96bb5963-a4c6-4659-ac33-60f8573e8006")
+			(uuid "8105430b-57e6-4988-b1d3-12f5e9869067")
 			(effects
 				(font
 					(size 1 1)
@@ -4391,7 +4498,7 @@
 		(property "Value" "DM-OLED096-636"
 			(at 0.635 13.97 0)
 			(layer "F.Fab")
-			(uuid "3fbe39c5-3a03-42dd-8cec-e9edf881d5a8")
+			(uuid "b4045fe2-8b4e-4df3-b8b9-4c6a9f93d9c6")
 			(effects
 				(font
 					(size 1 1)
@@ -4403,7 +4510,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "16ff00d9-cdfb-4b8e-9036-9625e5ece798")
+			(uuid "79230e85-21a8-4014-9aa7-30d27cd175e0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4414,7 +4521,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4d75859a-070d-482b-8278-35704595c1ed")
+			(uuid "1b8be9fa-cb64-4e31-91cf-fe48c2cc698b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4528,6 +4635,12 @@
 		(path "/27a9d0fe-1596-4d6c-9afc-416868697768")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "3" "4" "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4837,6 +4950,17 @@
 			(uuid "937bf6ec-bde3-45a3-a145-067785ab6124")
 		)
 		(embedded_fonts no)
+		(model "/home/yantrigo/Desktop/projects/meshmerize_line_follower_2026/ver_2.0/3d_files/DM-OLED096-636--3DModel-STEP-56544.STEP"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
@@ -4917,6 +5041,12 @@
 		(path "/b39099f1-d0cd-43d7-b290-7f72417d06d1")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5123,6 +5253,12 @@
 		(path "/d5b2371b-3ba0-437f-9466-87acf33a9ef2")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5439,6 +5575,12 @@
 		(path "/fbdef77f-644b-4c2e-bba1-c2547733fce1")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5796,6 +5938,12 @@
 		(path "/1b1c6b4c-a0fe-4c8e-8951-30f92fd1b79d")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6085,6 +6233,15 @@
 		(path "/c6ba15d2-0ade-41dc-be9c-a8c9b0da971f")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "11" "12" "13" "14" "15"
+					"16" "17" "21" "19" "18" "39" "20" "40" "38" "37" "36" "35" "34" "33"
+					"32" "31" "30" "29" "28" "27" "26" "25" "24" "23" "22"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7057,6 +7214,17 @@
 				(xyz 0 0 0)
 			)
 		)
+		(model "/home/yantrigo/Desktop/projects/meshmerize_line_follower_2026/ver_2.0/3d_files/YAAJ_BluePill_PinHeaders_H_SWD/YAAJ_BluePill_PinHeaders_H_SWD_cp.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -7124,6 +7292,12 @@
 		(path "/39dc83cc-2f8d-466a-bd7f-693a05e7f8b6")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7339,6 +7513,14 @@
 		(path "/e7642ba2-4eb0-4388-b181-e6807dd48769")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "16" "10" "14" "15" "12" "11" "13" "2" "1" "4" "5" "7" "6" "3"
+					"8" "9"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7716,6 +7898,17 @@
 			(uuid "0be33f4c-d44e-431c-b968-4fc249c09810")
 		)
 		(embedded_fonts no)
+		(model "/home/yantrigo/Desktop/projects/meshmerize_line_follower_2026/ver_2.0/3d_files/ROB-14450--3DModel-STEP-418109.STEP"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
@@ -7796,6 +7989,12 @@
 		(path "/da5c7e47-c147-407b-abb1-2053825f5126")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8020,6 +8219,12 @@
 		(path "/417609e4-9b03-4d36-a0ab-4fc77b8213db")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8241,6 +8446,12 @@
 		(path "/57882bd5-c861-43f9-9a42-06e174d3a32e")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8635,6 +8846,12 @@
 		(path "/80fac9f5-d4ec-45e4-91ba-100b4b74a3d0")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8787,6 +9004,12 @@
 		(path "/ea8e4075-a81e-4354-9ab5-76ad5880864b")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8952,6 +9175,12 @@
 		(path "/3f90b355-234f-40f7-91e1-287df1a79d95")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9158,6 +9387,12 @@
 		(path "/639870dd-c3e1-4e9b-9c54-bbdb3593c72b")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9310,6 +9545,12 @@
 		(path "/6c19ea89-f8f7-4558-ad2e-defc1d337e06")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9545,6 +9786,12 @@
 		(path "/f0b3a444-4d5b-4fb3-8a58-94ad9e85578b")
 		(sheetname "/")
 		(sheetfile "line_follower_pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
