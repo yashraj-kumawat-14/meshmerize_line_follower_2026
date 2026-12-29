@@ -1,0 +1,11 @@
+[  1%] Built target bs2_default
+[  4%] Built target bs2_default_library
+[  5%] Building C object CMakeFiles/maze_solving_line_follower_robot.dir/maze_solving_line_follower_robot.c.o
+/home/yantrigo/Desktop/projects/meshmerize_line_follower_2026/firmware/maze_solving_line_follower_robot/maze_solving_line_follower_robot.c: In function 'recovery_line_check':
+/home/yantrigo/Desktop/projects/meshmerize_line_follower_2026/firmware/maze_solving_line_follower_robot/maze_solving_line_follower_robot.c:1027:25: error: 'RECOVERY_CONFIRM' undeclared (first use in this function)
+ 1027 |     if (*found_count >= RECOVERY_CONFIRM)
+      |                         ^~~~~~~~~~~~~~~~
+/home/yantrigo/Desktop/projects/meshmerize_line_follower_2026/firmware/maze_solving_line_follower_robot/maze_solving_line_follower_robot.c:1027:25: note: each undeclared identifier is reported only once for each function it appears in
+gmake[2]: *** [CMakeFiles/maze_solving_line_follower_robot.dir/build.make:79: CMakeFiles/maze_solving_line_follower_robot.dir/maze_solving_line_follower_robot.c.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:2395: CMakeFiles/maze_solving_line_follower_robot.dir/all] Error 2
+gmake: *** [Makefile:91: all] Error 2

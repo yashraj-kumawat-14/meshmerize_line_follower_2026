@@ -1,0 +1,183 @@
+(footprint "mp1584_footprint"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ffc15d95-d22f-4389-938f-b70593f63804")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "mp1584_footprint"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a2eb15c4-0545-4b42-b859-1e7519dde2a2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d7dbf8bf-e8fb-412b-a671-1b18112b7b5e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ef5bc9a9-f9d8-478f-9288-2b5a6853c5b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c66a7d3d-1dc4-4a17-982a-5f39314899f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -10.34 -6.19)
+		(size 1.27 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "e05eb0a6-51ec-440d-b513-93aa99e21961")
+	)
+	(pad "1" thru_hole roundrect
+		(at -10.34 -3.69)
+		(size 1.27 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "4946ac76-4a93-468b-a7bd-cf6cdb255622")
+	)
+	(pad "2" thru_hole roundrect
+		(at -10.33 5.31)
+		(size 1.27 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "0693fa02-a7a6-4106-a981-1fc8d20e9856")
+	)
+	(pad "2" thru_hole roundrect
+		(at -10.33 7.81)
+		(size 1.27 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "9684da46-f10c-43ec-9ef6-11a9936c1d12")
+	)
+	(pad "3" thru_hole roundrect
+		(at 8.66 5.31)
+		(size 1.27 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "b195c64e-6118-4c40-9576-c9554d6300cd")
+	)
+	(pad "3" thru_hole roundrect
+		(at 8.66 7.81)
+		(size 1.27 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "94760ddc-c8ee-4bc9-ba4d-1b42818e5e6e")
+	)
+	(pad "4" thru_hole roundrect
+		(at 8.67 -6.2)
+		(size 1.27 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "ba68ec3e-107d-4aa0-a66a-e8ca4541a5e2")
+	)
+	(pad "4" thru_hole roundrect
+		(at 8.67 -3.7)
+		(size 1.27 1.27)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "cd00b409-3f18-4ce2-a850-a9dd62885730")
+	)
+	(zone
+		(layer "F.SilkS")
+		(uuid "7e0a24bf-6632-4292-95ba-d2c32a24e87b")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -11.84 -7.7) (xy 10.16 -7.7) (xy 10.16 9.3) (xy -11.84 9.3)
+			)
+		)
+	)
+	(group ""
+		(uuid "00af3ba1-a958-4b19-884a-e8c36000bb3c")
+		(members "0693fa02-a7a6-4106-a981-1fc8d20e9856" "4946ac76-4a93-468b-a7bd-cf6cdb255622"
+			"7e0a24bf-6632-4292-95ba-d2c32a24e87b" "94760ddc-c8ee-4bc9-ba4d-1b42818e5e6e"
+			"9684da46-f10c-43ec-9ef6-11a9936c1d12" "a2eb15c4-0545-4b42-b859-1e7519dde2a2"
+			"b195c64e-6118-4c40-9576-c9554d6300cd" "ba68ec3e-107d-4aa0-a66a-e8ca4541a5e2"
+			"c66a7d3d-1dc4-4a17-982a-5f39314899f8" "cd00b409-3f18-4ce2-a850-a9dd62885730"
+			"e05eb0a6-51ec-440d-b513-93aa99e21961" "ffc15d95-d22f-4389-938f-b70593f63804"
+		)
+	)
+	(embedded_fonts no)
+)
