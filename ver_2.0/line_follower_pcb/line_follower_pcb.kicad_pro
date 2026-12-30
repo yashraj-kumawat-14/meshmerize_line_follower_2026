@@ -8,7 +8,7 @@
         "apply_defaults_to_fp_fields": false,
         "apply_defaults_to_fp_shapes": false,
         "apply_defaults_to_fp_text": false,
-        "board_outline_line_width": 0.05,
+        "board_outline_line_width": 0.2,
         "copper_line_width": 0.2,
         "copper_text_italic": false,
         "copper_text_size_h": 1.5,
@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -142,7 +148,7 @@
         "max_error": 0.005,
         "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.2,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -206,7 +212,10 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.2
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +242,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -515,14 +529,187 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.5,
+        "name": "battery",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "via_diameter": 1.2,
+        "via_drill": 0.8
+      },
+      {
+        "clearance": 0.5,
+        "name": "motor",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "via_diameter": 1.2,
+        "via_drill": 0.8
+      },
+      {
+        "clearance": 0.5,
+        "name": "power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 1.2,
+        "via_drill": 0.8
+      },
+      {
+        "clearance": 0.4,
+        "name": "signal",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 1.2,
+        "via_drill": 0.8
       }
     ],
     "meta": {
       "version": 5
     },
     "net_colors": {},
-    "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_assignments": {
+      "Net-(J1-Pin_1)": [
+        "battery"
+      ]
+    },
+    "netclass_patterns": [
+      {
+        "netclass": "battery",
+        "pattern": "/VOUT"
+      },
+      {
+        "netclass": "battery",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "power",
+        "pattern": "/+5V"
+      },
+      {
+        "netclass": "power",
+        "pattern": "/+3.3V"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/PWMA"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/PWMB"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/M1_IN"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/M2_IN"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/M3_IN"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/M4_IN"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/STDBY"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/STM_LOGIC_LEVEL"
+      },
+      {
+        "netclass": "motor",
+        "pattern": "/M1_OUT"
+      },
+      {
+        "netclass": "motor",
+        "pattern": "/M2_OUT"
+      },
+      {
+        "netclass": "motor",
+        "pattern": "/M3_OUT"
+      },
+      {
+        "netclass": "motor",
+        "pattern": "/M4_OUT"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/I2C_SDA"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/I2C_SCL"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/RED_PIN"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/UP_BTN"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/DOWN_BTN"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/SELECT_BTN"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/BACK_BTN"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/A0"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/A1"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/A2"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/A3"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/A4"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/A5"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/A6"
+      },
+      {
+        "netclass": "signal",
+        "pattern": "/A7"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
